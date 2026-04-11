@@ -19,3 +19,8 @@ export const supabase = isSupabaseConfigured
 if (!isSupabaseConfigured) {
   console.warn("⚠️ Supabase não configurado ou chaves padrão detectadas. O site funcionará apenas com armazenamento local/padrão.");
 }
+
+// Expõe globalmente para facilitar a limpeza temporária via DevTools
+if (typeof window !== 'undefined') {
+  (window as any).supabase = supabase;
+}
