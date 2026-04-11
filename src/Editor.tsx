@@ -22,7 +22,7 @@ const plugins = [fontPlugin] as any;
 export const Editor = () => {
     const location = useLocation();
     const path = location.pathname.replace('/editor', '') || '/';
-    const storageKey = `puck-data-${path}`;
+    const storageKey = `puck-data-${path}-premium-v4`;
     
     const [data, setData] = useState<any>(null);
     const [loading, setLoading] = useState(true);

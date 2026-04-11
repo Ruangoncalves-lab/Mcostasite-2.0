@@ -6,7 +6,7 @@ import { supabase, isSupabaseConfigured } from './supabase';
  */
 
 const TABLE_NAME = 'puck_pages';
-const DB_NAME = "puck_editor_db"; 
+const DB_NAME = "puck_editor_db_premium_v4"; 
 const STORE_NAME = "pages";
 const DB_VERSION = 1;
 

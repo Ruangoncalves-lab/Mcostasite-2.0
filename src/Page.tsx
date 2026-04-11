@@ -11,7 +11,7 @@ import { useEffect, useState } from "react";
 export const Page = () => {
     const location = useLocation();
     const path = location.pathname;
-    const storageKey = `puck-data-${path}`;
+    const storageKey = `puck-data-${path}-premium-v4`;
     
     const [data, setData] = useState<any>(null);
     const [loading, setLoading] = useState(true);
